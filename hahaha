@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> First Project </title>
+</head>
+<body>
+    <h1> Sou euu :) </h1>
+    <h3> Hello XD </h3>
+</body>
+    <p> Youtuber (tuga) favorito: <a href=https://youtube.com> WUANT </a>. </p>
+    <p> Não sei se estou a fazer isto bem, espero que sim </p>
+    <img> src="/https://pin.it" 
+    <h2>As minhas 5 coisas preferidas para fazer</h2>
+    <ol>
+        <li> Andar de Skate </li>
+        <li> Desenhar </li>
+        <li> Jogar (no mac ou nintendo(s) </li>
+        <li> Fazer coisas para o meu quarto </li>
+        <li> Escrever </li>
+    </ol>
+</html>
